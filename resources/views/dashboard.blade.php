@@ -77,8 +77,8 @@
                         Search for products and discover nearby stores.
                     </p>
 
-                    <a href="#"
-                       class="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+                    <a href="{{ route('products.index') }}"
+                        class="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
                         Search Products
                     </a>
 

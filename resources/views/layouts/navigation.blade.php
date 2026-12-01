@@ -93,6 +93,13 @@
                                         this.closest('form').submit();">
                         {{ __('Log Out') }}
                     </x-responsive-nav-link>
+
+                    <x-nav-link :href="route('products.index')"
+                        :active="request()->routeIs('products.*')">
+
+                    {{ __('Products') }}
+
+</x-nav-link>
                 </form>
             </div>
         </div>
