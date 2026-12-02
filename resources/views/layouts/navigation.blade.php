@@ -97,9 +97,20 @@
                     <x-nav-link :href="route('products.index')"
                         :active="request()->routeIs('products.*')">
 
-                    {{ __('Products') }}
+                        {{ __('Products') }}
 
-</x-nav-link>
+                    </x-nav-link>
+                    <x-nav-link :href="route('stores.index')"
+                        :active="request()->routeIs('stores.*')">
+
+                        {{ __('Stores') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('inventories.index')"
+                        :active="request()->routeIs('inventories.*')">
+
+                        {{ __('Inventory') }}
+                    </x-nav-link>
+                    
                 </form>
             </div>
         </div>

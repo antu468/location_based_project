@@ -176,6 +176,37 @@
                 </a>
 
             </div>
+            <div class="bg-white rounded-xl shadow-sm p-6">
+
+                <h3 class="text-lg font-bold text-gray-800">
+                    Store Management
+                </h3>
+
+                <p class="text-gray-500 mt-2 mb-4">
+                    Manage store names, addresses and locations.
+                </p>
+
+                <a href="{{ route('stores.index') }}"
+                    class="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg">
+                    Manage Stores
+                </a>
+
+            </div>
+            <div class="bg-white rounded-xl shadow-sm p-6">
+
+                <h3 class="text-lg font-bold text-gray-800">
+                    Inventory Management
+                </h3>
+
+                <p class="text-gray-500 mt-2 mb-4">
+                    Manage product prices and stock across stores.
+                </p>
+
+                <a href="{{ route('inventories.index') }}"
+                    class="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg">
+                    Manage Inventory
+                </a>
+            </div>
 
         </div>
 

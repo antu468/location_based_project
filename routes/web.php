@@ -4,6 +4,8 @@ use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\StoreController;
+use App\Http\Controllers\InventoryController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -43,5 +45,16 @@ Route::middleware(['auth'])->group(function () {
     )->name('dashboard');
 
     Route::resource('products', ProductController::class);
+
+});
+
+Route::middleware(['auth'])->group(function () {
+
+    // Store Management
+    Route::resource('stores', StoreController::class);
+
+    // Inventory Management
+    Route::resource('inventories', InventoryController::class)
+        ->except(['show']);
 
 });

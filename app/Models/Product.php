@@ -11,4 +11,9 @@ class Product extends Model
         'category',
         'description',
     ];
+    public function inventories()
+        {
+            return $this->hasMany(Inventory::class);
+        }
+    
 }
