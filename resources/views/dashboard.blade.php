@@ -219,6 +219,19 @@
                     </p>
 
                 </a>
+                <a href="{{ route('price-comparison.index') }}"
+                    class="block bg-white p-6 rounded-lg shadow hover:bg-gray-50">
+
+                    <h3 class="text-lg font-semibold text-gray-800">
+                        Price Comparison
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Compare product prices and find the best deals across stores.
+                    </p>
+
+                </a>
+
             </div>
 
         </div>

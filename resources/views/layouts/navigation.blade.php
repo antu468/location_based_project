@@ -115,6 +115,11 @@
 
                         {{ __('Product Search') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('price-comparison.index')"
+                        :active="request()->routeIs('price-comparison.*')">
+
+                        {{ __('Price Comparison') }}
+                    </x-nav-link>
                 </form>
             </div>
         </div>
