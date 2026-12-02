@@ -6,6 +6,7 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\StoreController;
 use App\Http\Controllers\InventoryController;
+use App\Http\Controllers\ProductSearchController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -57,4 +58,9 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('inventories', InventoryController::class)
         ->except(['show']);
 
+    Route::get('/product-search', [ProductSearchController::class, 'index'])
+    ->name('product-search.index');
+
 });
+
+

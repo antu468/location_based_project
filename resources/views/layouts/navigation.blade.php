@@ -110,7 +110,11 @@
 
                         {{ __('Inventory') }}
                     </x-nav-link>
-                    
+                    <x-nav-link :href="route('product-search.index')"
+                        :active="request()->routeIs('product-search.*')">
+
+                        {{ __('Product Search') }}
+                    </x-nav-link>
                 </form>
             </div>
         </div>

@@ -206,6 +206,19 @@
                     class="inline-block bg-blue-600 text-white px-5 py-2 rounded-lg">
                     Manage Inventory
                 </a>
+
+                <a href="{{ route('product-search.index') }}"
+                    class="block bg-white p-6 rounded-lg shadow hover:bg-gray-50">
+
+                    <h3 class="text-lg font-semibold text-gray-800">
+                        Location-Based Product Search
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Find products and compare prices at nearby stores.
+                    </p>
+
+                </a>
             </div>
 
         </div>
