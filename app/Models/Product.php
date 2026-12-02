@@ -15,5 +15,9 @@ class Product extends Model
         {
             return $this->hasMany(Inventory::class);
         }
-    
+
+    public function searches()
+    {
+        return $this->hasMany(ProductSearch::class);
+    }
 }

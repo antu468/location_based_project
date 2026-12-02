@@ -9,6 +9,7 @@ use App\Http\Controllers\InventoryController;
 use App\Http\Controllers\ProductSearchController;
 use App\Http\Controllers\PriceComparisonController;
 
+
 Route::get('/', function () {
     return view('welcome');
 });
@@ -63,7 +64,13 @@ Route::middleware(['auth'])->group(function () {
     ->name('product-search.index');
 
     Route::get('/price-comparison', [PriceComparisonController::class, 'index'])
-    ->name('price-comparison.index');
+        ->name('price-comparison.index');
+
+    Route::get('/product-search', [ProductSearchController::class, 'index'])
+        ->name('product-search.index');
+
+    Route::get('/product-autocomplete', [ProductSearchController::class, 'autocomplete'])
+        ->name('product-search.autocomplete');
 
 });
 
